@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+local.env
+outputs/
+checkpoints/
+data/
+training_jsons/
+wandb/
+*.bin
+*.pt
+*.safetensors
